@@ -7,3 +7,8 @@ How to send Push Notifications (in Swift): https://appcoda.com/push-notification
 Generate PEM certificate: https://stackoverflow.com/questions/21250510/generate-pem-file-used-to-setup-apple-push-notification
 
 Getting Location: http://www.seemuapps.com/swift-get-users-location-gps-coordinates
+
+How to configure a ScrollView with AutoLayout: https://medium.com/@pradeep_chauhan/how-to-configure-a-uiscrollview-with-auto-layout-in-interface-builder-218dcb4022d7
+
+Activity indicator: https://github.com/erangaeb/dev-notes/tree/master/swift
+
