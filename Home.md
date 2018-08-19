@@ -12,3 +12,4 @@ How to configure a ScrollView with AutoLayout: https://medium.com/@pradeep_chauh
 
 Activity indicator: https://github.com/erangaeb/dev-notes/tree/master/swift
 
+Creating a Flask backed for iOS apps: https://hackernoon.com/learning-flask-being-an-ios-developer-3c6ec8c2ba83
