@@ -15,3 +15,5 @@ Activity indicator: https://github.com/erangaeb/dev-notes/tree/master/swift
 Creating a Flask backed for iOS apps: https://hackernoon.com/learning-flask-being-an-ios-developer-3c6ec8c2ba83
 
 Reusable components using .xib files: https://developerslogblog.wordpress.com/2017/05/14/swiff-3-reusable-components-using-xib-files-and-the-interface-builder/
+
+Distribute componentes evenly with auto layout: https://stackoverflow.com/questions/13075415/evenly-space-multiple-views-within-a-container-view
