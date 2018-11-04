@@ -17,3 +17,5 @@ Creating a Flask backed for iOS apps: https://hackernoon.com/learning-flask-bein
 Reusable components using .xib files: https://developerslogblog.wordpress.com/2017/05/14/swiff-3-reusable-components-using-xib-files-and-the-interface-builder/
 
 Distribute componentes evenly with auto layout: https://stackoverflow.com/questions/13075415/evenly-space-multiple-views-within-a-container-view
+
+Custom map annotations: https://digitalleaves.com/blog/2016/12/building-the-perfect-ios-map-ii-completely-custom-annotation-views/
