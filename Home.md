@@ -19,3 +19,5 @@ Reusable components using .xib files: https://developerslogblog.wordpress.com/20
 Distribute componentes evenly with auto layout: https://stackoverflow.com/questions/13075415/evenly-space-multiple-views-within-a-container-view
 
 Custom map annotations: https://digitalleaves.com/blog/2016/12/building-the-perfect-ios-map-ii-completely-custom-annotation-views/
+
+Customize annotation view: https://stackoverflow.com/questions/30793315/customize-mkannotation-callout-view
