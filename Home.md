@@ -21,3 +21,5 @@ Distribute componentes evenly with auto layout: https://stackoverflow.com/questi
 Custom map annotations: https://digitalleaves.com/blog/2016/12/building-the-perfect-ios-map-ii-completely-custom-annotation-views/
 
 Customize annotation view: https://stackoverflow.com/questions/30793315/customize-mkannotation-callout-view
+
+Icon generation for iOS apps: https://medium.com/sketch-app-sources/painless-icon-generation-for-ios-apps-with-sketch-and-xcode-part-1-a169794aac8b
