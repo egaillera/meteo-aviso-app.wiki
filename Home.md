@@ -23,3 +23,5 @@ Custom map annotations: https://digitalleaves.com/blog/2016/12/building-the-perf
 Customize annotation view: https://stackoverflow.com/questions/30793315/customize-mkannotation-callout-view
 
 Icon generation for iOS apps: https://medium.com/sketch-app-sources/painless-icon-generation-for-ios-apps-with-sketch-and-xcode-part-1-a169794aac8b
+
+Manage secrets in Github with Xcode: https://medium.com/faun/secure-coding-how-to-protect-your-secure-information-in-xcode-project-60c75258f576
